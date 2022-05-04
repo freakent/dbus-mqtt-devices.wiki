@@ -1,1 +1,1 @@
-[Home][Home](gjgjhgjhg)
+[Home](/freakent/dbus-mqtt-devices/wiki)
