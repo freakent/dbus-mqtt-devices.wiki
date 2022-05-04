@@ -2,4 +2,4 @@ Welcome to the dbus-mqtt-devices wiki!
 
 More information of specific types of usage:
 
-* [PV Inverter](./pvinverter)
+* [PV Inverter](./PV-Inverter)
